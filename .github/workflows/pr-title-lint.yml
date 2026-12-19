@@ -1,7 +1,9 @@
 name: pr-title-lint
 
+# It runs on pull_request: GitHub blocks pull_request_target on public repos by
+# default, and reading the title needs none of its extra power.
 on:
-  pull_request_target:
+  pull_request:
     types:
       - opened
       - reopened
